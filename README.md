@@ -105,7 +105,7 @@ Ensure Python is installed on your system.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Netflix-Content-Analytics.git
+   git clone https://github.com/Imtiazpias/Netflix-Content-Analytics.git
    ```
 
 2. Navigate to the project directory:
@@ -128,7 +128,7 @@ Ensure Python is installed on your system.
    jupyter notebook
    ```
 
-6. Open `netflix_project.ipynb` and run the cells sequentially.
+6. Open `Netflix_Content_Analysis_project.ipynb` and run the cells sequentially.
 
 ## 📌 Future Improvements
 
