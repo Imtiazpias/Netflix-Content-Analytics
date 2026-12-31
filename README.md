@@ -89,7 +89,7 @@ The dataset contains information such as title, content type, director, cast, co
 ```text
 Netflix-Content-Analytics/
 │
-├── nnetflix_Content_Analysis_project
+├── Netflix_Content_Analysis_project
 ├── netflix_titles.csv
 └── README.md
 ```
